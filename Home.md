@@ -13,4 +13,6 @@ This was inspired by an old Minecraft mod.  I think DartCraft did the initial "o
 
 Anyway, I did some mining and my inventory filled up fast, and I figured MineTest could use these.  I created all-new 32x32 textures for these based on the default textures, and darkening one row/column per compression, from the outside in.  Some of these make good ornamental blocks.  They can also be a challenge all by themselves.  It takes a whole factory (or years and years of clicking) to make an Ultra Packed block of anything.  ;-)
 
+The packed blocks all act as stone and get increasingly hard to break.
+
 At the moment (v0.9) there is only one mod compatibility coded in: if you have moreblocks installed, 9 cobble will make one moreblocks:compressed_cobblestone.  So in that case, I leave those recipes alone and let you convert 2 compressed cobblestone into 2 of my packed cobble (and back again).  From there you can proceed to higher levels of packed goodness.
